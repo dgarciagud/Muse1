@@ -1,0 +1,667 @@
+ticker,sector_gics,indice_sp,nombre
+A,Salud,SP500,"Agilent Technologies, Inc."
+AA,Materiales,SP400,Alcoa Corporation
+AAP,Consumo discrecional,SP600,Advance Auto Parts Inc.
+AAPL,Tecnología de la información,SP500,Apple Inc.
+ABBV,Salud,SP500,AbbVie Inc.
+ABT,Salud,SP500,Abbott Laboratories
+ACHC,Salud,SP600,"Acadia Healthcare Company, Inc."
+ACM,Industriales,SP400,AECOM
+ACN,Tecnología de la información,SP500,Accenture plc
+ADBE,Tecnología de la información,SP500,Adobe Inc.
+ADI,Tecnología de la información,SP500,"Analog Devices, Inc."
+ADM,Consumo básico,SP500,Archer-Daniels-Midland Company
+ADP,Industriales,SP500,"Automatic Data Processing, Inc."
+ADSK,Tecnología de la información,SP500,"Autodesk, Inc."
+AEP,Utilities,SP500,American Electric Power Company
+AFG,Finanzas,SP400,"American Financial Group, Inc."
+AFL,Finanzas,SP500,AFLAC Incorporated
+AGCO,Industriales,SP400,AGCO Corporation
+AIG,Finanzas,SP500,"American International Group, I"
+AIZ,Finanzas,SP500,"Assurant, Inc."
+AJG,Finanzas,SP500,Arthur J. Gallagher & Co.
+AKAM,Tecnología de la información,SP500,"Akamai Technologies, Inc."
+ALB,Materiales,SP500,Albemarle Corporation
+ALGN,Salud,SP500,"Align Technology, Inc."
+ALK,Industriales,SP400,"Alaska Air Group, Inc."
+ALL,Finanzas,SP500,Allstate Corporation (The)
+ALLY,Finanzas,SP400,Ally Financial Inc.
+ALNY,Salud,fuera del S&P 1500,"Alnylam Pharmaceuticals, Inc."
+AMAT,Tecnología de la información,SP500,"Applied Materials, Inc."
+AMD,Tecnología de la información,SP500,"Advanced Micro Devices, Inc."
+AME,Industriales,SP500,"AMETEK, Inc."
+AMG,Finanzas,SP400,"Affiliated Managers Group, Inc."
+AMGN,Salud,SP500,Amgen Inc.
+AMKR,Tecnología de la información,SP400,"Amkor Technology, Inc."
+AMP,Finanzas,SP500,"Ameriprise Financial, Inc."
+AMT,Inmobiliario,SP500,American Tower Corporation (REI
+AMZN,Consumo discrecional,SP500,"Amazon.com, Inc."
+AN,Consumo discrecional,SP400,"AutoNation, Inc."
+ANET,Tecnología de la información,SP500,"Arista Networks, Inc."
+AON,Finanzas,SP500,Aon plc
+AOS,Industriales,SP500,A.O. Smith Corporation
+APA,Energía,SP500,APA Corporation
+APD,Materiales,SP500,"Air Products and Chemicals, Inc"
+APH,Tecnología de la información,SP500,Amphenol Corporation
+ARCC,Finanzas,fuera del S&P 1500,Ares Capital Corporation
+ARES,Finanzas,SP500,Ares Management Corporation
+ARMK,Consumo discrecional,SP400,Aramark
+ARW,Tecnología de la información,SP400,"Arrow Electronics, Inc."
+ARWR,Salud,SP400,"Arrowhead Pharmaceuticals, Inc."
+ASH,Materiales,SP400,Ashland Inc.
+AVGO,Tecnología de la información,SP500,Broadcom Inc.
+AVTR,Salud,SP400,"Avantor, Inc."
+AVY,Materiales,SP500,Avery Dennison Corporation
+AWI,Industriales,SP600,Armstrong World Industries Inc
+AWK,Utilities,SP500,"American Water Works Company, I"
+AXON,Industriales,SP500,"Axon Enterprise, Inc."
+AXP,Finanzas,SP500,American Express Company
+AXTA,Materiales,SP400,Axalta Coating Systems Ltd.
+AYI,Industriales,SP400,Acuity Inc.
+AZO,Consumo discrecional,SP500,"AutoZone, Inc."
+AZTA,Salud,SP600,"Azenta, Inc."
+BA,Industriales,SP500,Boeing Company (The)
+BAC,Finanzas,SP500,Bank of America Corporation
+BAH,Industriales,SP400,Booz Allen Hamilton Holding Cor
+BALL,Materiales,SP500,Ball Corporation
+BAX,Salud,SP500,Baxter International Inc.
+BBY,Consumo discrecional,SP500,"Best Buy Co., Inc."
+BC,Consumo discrecional,SP400,Brunswick Corporation
+BDX,Salud,SP500,"Becton, Dickinson and Company"
+BEN,Finanzas,SP500,"Franklin Templeton, Inc."
+BFAM,Consumo discrecional,SP600,Bright Horizons Family Solution
+BIIB,Salud,SP500,Biogen Inc.
+BILL,Tecnología de la información,SP400,"BILL Holdings, Inc."
+BIO,Salud,SP400,"Bio-Rad Laboratories, Inc."
+BJ,Consumo básico,SP400,"BJ's Wholesale Club Holdings, I"
+BKNG,Consumo discrecional,SP500,Booking Holdings Inc. Common St
+BKR,Energía,SP500,Baker Hughes Company
+BL,Tecnología de la información,SP600,"BlackLine, Inc."
+BLDR,Industriales,fuera del S&P 1500,"Builders FirstSource, Inc."
+BLK,Finanzas,SP500,"BlackRock, Inc."
+BMRN,Salud,SP400,BioMarin Pharmaceutical Inc.
+BMY,Salud,SP500,Bristol-Myers Squibb Company
+BNY,Finanzas,SP500,The Bank of New York Mellon Cor
+BR,Industriales,SP500,"Broadridge Financial Solutions,"
+BRKb,Finanzas,SP500,Berkshire Hathaway Inc. New
+BRKR,Salud,SP400,Bruker Corporation
+BRO,Finanzas,SP500,"Brown & Brown, Inc."
+BSX,Salud,SP500,Boston Scientific Corporation
+BURL,Consumo discrecional,SP400,"Burlington Stores, Inc."
+BWA,Consumo discrecional,SP400,BorgWarner Inc.
+BX,Finanzas,SP500,Blackstone Inc.
+BYD,Consumo discrecional,SP400,Boyd Gaming Corporation
+C,Finanzas,SP500,"Citigroup, Inc."
+CABO,Servicios de comunicación,fuera del S&P 1500,"Cable One, Inc."
+CACC,Finanzas,SP600,Credit Acceptance Corporation
+CACI,Industriales,SP400,"CACI International, Inc."
+CAG,Consumo básico,SP600,"ConAgra Brands, Inc."
+CAH,Salud,SP500,"Cardinal Health, Inc."
+CAR,Industriales,SP400,"Avis Budget Group, Inc."
+CARR,Industriales,SP500,Carrier Global Corporation
+CASY,Consumo básico,SP500,"Caseys General Stores, Inc."
+CAT,Industriales,SP500,"Caterpillar, Inc."
+CB,Finanzas,SP500,Chubb Limited
+CBRE,Inmobiliario,SP500,CBRE Group Inc
+CC,Materiales,SP600,Chemours Company (The)
+CCI,Inmobiliario,SP500,Crown Castle Inc.
+CCK,Materiales,SP400,"Crown Holdings, Inc."
+CCL,Consumo discrecional,SP500,Carnival Corporation Ltd.
+CDNS,Tecnología de la información,SP500,"Cadence Design Systems, Inc."
+CDW,Tecnología de la información,SP500,CDW Corporation
+CE,Materiales,SP600,Celanese Corporation
+CF,Materiales,SP500,"CF Industries Holdings, Inc."
+CFG,Finanzas,SP500,"Citizens Financial Group, Inc."
+CFR,Finanzas,SP400,"Cullen/Frost Bankers, Inc."
+CG,Finanzas,SP400,The Carlyle Group Inc.
+CGNX,Tecnología de la información,SP400,Cognex Corporation
+CHD,Consumo básico,SP500,"Church & Dwight Company, Inc."
+CHDN,Consumo discrecional,SP400,"Churchill Downs, Incorporated"
+CHE,Salud,SP400,Chemed Corp
+CHRW,Industriales,SP500,"C.H. Robinson Worldwide, Inc."
+CHTR,Servicios de comunicación,SP500,"Charter Communications, Inc."
+CHWY,Consumo discrecional,SP400,"Chewy, Inc."
+CI,Salud,SP500,The Cigna Group
+CIEN,Tecnología de la información,SP500,Ciena Corporation
+CINF,Finanzas,SP500,Cincinnati Financial Corporatio
+CL,Consumo básico,SP500,Colgate-Palmolive Company
+CLX,Consumo básico,SP500,Clorox Company (The)
+CMCSA,Servicios de comunicación,SP500,Comcast Corporation
+CME,Finanzas,SP500,CME Group Inc.
+CMG,Consumo discrecional,SP500,"Chipotle Mexican Grill, Inc."
+CMI,Industriales,SP500,Cummins Inc.
+CMS,Utilities,SP500,CMS Energy Corporation
+CNC,Salud,SP500,Centene Corporation
+CNP,Utilities,SP500,"CenterPoint Energy, Inc (Holdin"
+COF,Finanzas,SP500,Capital One Financial Corporati
+COHR,Tecnología de la información,SP500,Coherent Corp.
+COIN,Finanzas,SP500,"Coinbase Global, Inc."
+COLM,Consumo discrecional,SP400,Columbia Sportswear Company
+COO,Salud,SP500,"The Cooper Companies, Inc."
+COP,Energía,SP500,ConocoPhillips
+COR,Salud,SP500,"Cencora, Inc."
+COST,Consumo básico,SP500,Costco Wholesale Corporation
+CPAY,Finanzas,SP500,"Corpay, Inc."
+CPRT,Industriales,SP500,"Copart, Inc."
+CRL,Salud,SP500,Charles River Laboratories Inte
+CRM,Tecnología de la información,SP500,"Salesforce, Inc."
+CROX,Consumo discrecional,SP400,"Crocs, Inc."
+CRWD,Tecnología de la información,SP500,"CrowdStrike Holdings, Inc."
+CSCO,Tecnología de la información,SP500,"Cisco Systems, Inc."
+CSGP,Inmobiliario,SP500,"CoStar Group, Inc."
+CSL,Industriales,SP400,Carlisle Companies Incorporated
+CSX,Industriales,SP500,CSX Corporation
+CTAS,Industriales,SP500,Cintas Corporation
+CTSH,Tecnología de la información,SP500,Cognizant Technology Solutions 
+CTVA,Materiales,SP400,"Corteva, Inc."
+CVNA,Consumo discrecional,SP500,Carvana Co.
+CVS,Salud,SP500,CVS Health Corporation
+CVX,Energía,SP500,Chevron Corporation
+D,Utilities,SP500,"Dominion Energy, Inc."
+DAL,Industriales,SP500,"Delta Air Lines, Inc."
+DAR,Consumo básico,SP400,Darling Ingredients Inc.
+DBX,Tecnología de la información,SP400,"Dropbox, Inc."
+DD,Materiales,SP500,"DuPont de Nemours, Inc."
+DDOG,Tecnología de la información,SP500,"Datadog, Inc."
+DE,Industriales,SP500,Deere & Company
+DECK,Consumo discrecional,SP500,Deckers Outdoor Corporation
+DELL,Tecnología de la información,SP500,Dell Technologies Inc.
+DG,Consumo básico,SP500,Dollar General Corporation
+DGX,Salud,SP500,Quest Diagnostics Incorporated
+DHI,Consumo discrecional,SP500,"D.R. Horton, Inc."
+DHR,Salud,SP500,Danaher Corporation
+DIS,Servicios de comunicación,SP500,Walt Disney Company (The)
+DKS,Consumo discrecional,SP400,Dick's Sporting Goods Inc
+DLB,Tecnología de la información,SP400,Dolby Laboratories
+DLTR,Consumo básico,SP500,"Dollar Tree, Inc."
+DNLI,Salud,fuera del S&P 1500,Denali Therapeutics Inc.
+DOCU,Tecnología de la información,SP400,"DocuSign, Inc."
+DOV,Industriales,SP500,Dover Corporation
+DOW,Materiales,SP500,Dow Inc.
+DOX,Tecnología de la información,fuera del S&P 1500,Amdocs Limited
+DPZ,Consumo discrecional,SP500,Domino's Pizza Inc
+DRI,Consumo discrecional,SP500,"Darden Restaurants, Inc."
+DT,Tecnología de la información,SP400,"Dynatrace, Inc."
+DTE,Utilities,SP500,DTE Energy Company
+DUK,Utilities,SP500,Duke Energy Corporation (Holdin
+DVA,Salud,SP500,DaVita Inc.
+DVN,Energía,SP500,Devon Energy Corporation
+DXC,Tecnología de la información,SP600,DXC Technology Company
+DXCM,Salud,SP500,"DexCom, Inc."
+EBAY,Consumo discrecional,SP500,eBay Inc.
+ECL,Materiales,SP500,Ecolab Inc.
+EEFT,Finanzas,SP400,"Euronet Worldwide, Inc."
+EFX,Industriales,SP500,"Equifax, Inc."
+EHC,Salud,SP400,Encompass Health Corporation
+EIX,Utilities,SP500,Edison International
+EL,Consumo básico,SP500,"Estee Lauder Companies, Inc. (T"
+ELV,Salud,SP500,"Elevance Health, Inc."
+EME,Industriales,SP500,"EMCOR Group, Inc."
+EMN,Materiales,SP600,Eastman Chemical Company
+EMR,Industriales,SP500,Emerson Electric Company
+ENOV,Salud,SP600,Enovis Corporation
+ENPH,Tecnología de la información,SP600,"Enphase Energy, Inc."
+ENTG,Tecnología de la información,SP400,"Entegris, Inc."
+EOG,Energía,SP500,"EOG Resources, Inc."
+EPAM,Tecnología de la información,SP600,"EPAM Systems, Inc."
+EQH,Finanzas,SP400,"Equitable Holdings, Inc."
+EQT,Energía,SP500,EQT Corporation
+ES,Utilities,SP500,Eversource Energy (D/B/A)
+ESI,Materiales,SP600,Element Solutions Inc.
+ESNT,Finanzas,SP400,Essent Group Ltd.
+ESTC,Tecnología de la información,fuera del S&P 1500,Elastic N.V.
+ETN,Industriales,SP500,"Eaton Corporation, PLC"
+ETR,Utilities,SP500,Entergy Corporation
+ETSY,Consumo discrecional,SP600,"Etsy, Inc."
+EVR,Finanzas,SP400,Evercore Inc.
+EVRG,Utilities,SP500,"Evergy, Inc."
+EW,Salud,SP500,Edwards Lifesciences Corporatio
+EWBC,Finanzas,SP400,"East West Bancorp, Inc."
+EXC,Utilities,SP500,Exelon Corporation
+EXEL,Salud,SP400,"Exelixis, Inc."
+EXP,Materiales,SP400,Eagle Materials Inc
+EXPD,Industriales,SP500,Expeditors International of Was
+EXPE,Consumo discrecional,SP500,"Expedia Group, Inc."
+F,Consumo discrecional,SP500,Ford Motor Company
+FAF,Finanzas,SP400,First American Corporation (New
+FANG,Energía,SP500,"Diamondback Energy, Inc."
+FAST,Industriales,SP500,Fastenal Company
+FBIN,Industriales,SP400,"Fortune Brands Innovations, Inc"
+FCX,Materiales,SP500,"Freeport-McMoRan, Inc."
+FDS,Finanzas,SP500,FactSet Research Systems Inc.
+FDX,Industriales,SP500,FedEx Corporation
+FE,Utilities,SP500,FirstEnergy Corp.
+FFIV,Tecnología de la información,SP500,"F5, Inc."
+FHN,Finanzas,SP400,First Horizon Corporation
+FICO,Tecnología de la información,SP500,Fair Isaac Corporation
+FIS,Finanzas,SP500,Fidelity National Information S
+FITB,Finanzas,SP500,Fifth Third Bancorp
+FIVE,Consumo discrecional,SP400,"Five Below, Inc."
+FIVN,Tecnología de la información,SP600,"Five9, Inc."
+FLEX,Tecnología de la información,SP500,Flex Ltd.
+FLS,Industriales,SP400,Flowserve Corporation
+FMC,Materiales,SP600,FMC Corporation
+FND,Consumo discrecional,SP400,"Floor & Decor Holdings, Inc."
+FNF,Finanzas,SP400,"Fidelity National Financial, In"
+FOX,Servicios de comunicación,SP500,Fox Corporation
+FOXA,Servicios de comunicación,SP500,Fox Corporation
+FOXF,Consumo discrecional,SP600,Fox Factory Holding Corp.
+FRPT,Consumo básico,SP600,"Freshpet, Inc."
+FSLR,Tecnología de la información,SP500,"First Solar, Inc."
+FTNT,Tecnología de la información,SP500,"Fortinet, Inc."
+FTV,Industriales,SP500,Fortive Corporation
+G,Industriales,SP400,Genpact Limited
+GAP,Consumo discrecional,SP400,"Gap, Inc. (The)"
+GD,Industriales,SP500,General Dynamics Corporation
+GDDY,Tecnología de la información,SP500,GoDaddy Inc.
+GE,Industriales,SP500,GE Aerospace
+GEN,Tecnología de la información,SP500,Gen Digital Inc.
+GGG,Industriales,SP400,Graco Inc.
+GH,Salud,fuera del S&P 1500,"Guardant Health, Inc."
+GILD,Salud,SP500,"Gilead Sciences, Inc."
+GIS,Consumo básico,SP500,"General Mills, Inc."
+GL,Finanzas,SP500,Globe Life Inc.
+GLW,Tecnología de la información,SP500,Corning Incorporated
+GM,Consumo discrecional,SP500,General Motors Company
+GMED,Salud,SP400,"Globus Medical, Inc."
+GNRC,Industriales,SP500,Generac Holdlings Inc.
+GNTX,Consumo discrecional,SP400,Gentex Corporation
+GOOG,Servicios de comunicación,SP500,Alphabet Inc.
+GOOGL,Servicios de comunicación,SP500,Alphabet Inc.
+GPC,Consumo discrecional,SP500,Genuine Parts Company
+GPK,Materiales,SP400,Graphic Packaging Holding Compa
+GPN,Finanzas,SP500,Global Payments Inc.
+GS,Finanzas,SP500,"Goldman Sachs Group, Inc. (The)"
+GWRE,Tecnología de la información,SP400,"Guidewire Software, Inc."
+GWW,Industriales,SP500,"W.W. Grainger, Inc."
+HAL,Energía,SP500,Halliburton Company
+HALO,Salud,SP400,"Halozyme Therapeutics, Inc."
+HAS,Consumo discrecional,SP500,"Hasbro, Inc."
+HBAN,Finanzas,SP500,Huntington Bancshares Incorpora
+HCA,Salud,SP500,"HCA Healthcare, Inc."
+HD,Consumo discrecional,SP500,"Home Depot, Inc. (The)"
+HEI,Industriales,fuera del S&P 1500,Heico Corporation
+HELE,Consumo básico,fuera del S&P 1500,Helen of Troy Limited
+HIG,Finanzas,SP500,"The Hartford Insurance Group, I"
+HII,Industriales,SP500,"Huntington Ingalls Industries, "
+HLT,Consumo discrecional,SP500,Hilton Worldwide Holdings Inc.
+HOG,Consumo discrecional,SP400,"Harley-Davidson, Inc."
+HON,Industriales,SP500,Honeywell International Inc.
+HPE,Tecnología de la información,SP500,Hewlett Packard Enterprise Comp
+HPQ,Tecnología de la información,SP500,HP Inc.
+HQY,Salud,SP400,"HealthEquity, Inc."
+HSIC,Salud,SP500,"Henry Schein, Inc."
+HUBB,Industriales,SP500,Hubbell Inc
+HUBS,Tecnología de la información,SP400,"HubSpot, Inc."
+HUM,Salud,SP500,Humana Inc.
+HUN,Materiales,fuera del S&P 1500,Huntsman Corporation
+HWM,Industriales,SP500,Howmet Aerospace Inc.
+HXL,Industriales,SP400,Hexcel Corporation
+IBKR,Finanzas,SP500,"Interactive Brokers Group, Inc."
+IBM,Tecnología de la información,SP500,International Business Machines
+ICE,Finanzas,SP500,Intercontinental Exchange Inc.
+IDXX,Salud,SP500,"IDEXX Laboratories, Inc."
+IEX,Industriales,SP500,IDEX Corporation
+IFF,Materiales,SP500,International Flavors & Fragran
+ILMN,Salud,SP500,"Illumina, Inc."
+INCY,Salud,SP500,Incyte Corporation
+INGR,Consumo básico,SP400,Ingredion Incorporated
+INSP,Salud,SP600,"Inspire Medical Systems, Inc."
+INTC,Tecnología de la información,SP500,Intel Corporation
+INTU,Tecnología de la información,SP500,Intuit Inc.
+IONS,Salud,fuera del S&P 1500,"Ionis Pharmaceuticals, Inc."
+IP,Materiales,SP500,International Paper Company
+IPGP,Tecnología de la información,SP400,IPG Photonics Corporation
+IQV,Salud,SP500,"IQVIA Holdings, Inc."
+IR,Industriales,SP500,Ingersoll Rand Inc.
+IRDM,Servicios de comunicación,SP600,Iridium Communications Inc
+ISRG,Salud,SP500,"Intuitive Surgical, Inc."
+IT,Tecnología de la información,SP500,"Gartner, Inc."
+ITT,Industriales,SP400,ITT Inc.
+ITW,Industriales,SP500,Illinois Tool Works Inc.
+IVZ,Finanzas,SP500,Invesco Ltd
+J,Industriales,SP500,Jacobs Solutions Inc.
+JBHT,Industriales,SP500,"J.B. Hunt Transport Services, I"
+JBL,Tecnología de la información,SP500,Jabil Inc.
+JCI,Industriales,SP500,Johnson Controls International 
+JEF,Finanzas,SP400,Jefferies Financial Group Inc.
+JKHY,Finanzas,SP500,"Jack Henry & Associates, Inc."
+JLL,Inmobiliario,SP400,Jones Lang LaSalle Incorporated
+JNJ,Salud,SP500,Johnson & Johnson
+JPM,Finanzas,SP500,JP Morgan Chase & Co.
+K,Consumo básico,fuera del S&P 1500,Kellanova
+KBR,Industriales,SP400,"KBR, Inc."
+KDP,Consumo básico,SP500,Keurig Dr Pepper Inc.
+KEY,Finanzas,SP500,KeyCorp
+KEYS,Tecnología de la información,SP500,Keysight Technologies Inc.
+KHC,Consumo básico,SP500,The Kraft Heinz Company
+KKR,Finanzas,SP500,KKR & Co. Inc.
+KLAC,Tecnología de la información,SP500,KLA Corporation
+KMB,Consumo básico,SP500,Kimberly-Clark Corporation
+KMI,Energía,SP500,"Kinder Morgan, Inc."
+KMX,Consumo discrecional,SP600,CarMax Inc
+KNX,Industriales,SP400,Knight-Swift Transportation Hol
+KO,Consumo básico,SP500,Coca-Cola Company (The)
+KR,Consumo básico,SP500,Kroger Company (The)
+L,Finanzas,SP500,Loews Corporation
+LAD,Consumo discrecional,SP400,"Lithia Motors, Inc."
+LDOS,Industriales,SP500,"Leidos Holdings, Inc."
+LEA,Consumo discrecional,SP400,Lear Corporation
+LEN,Consumo discrecional,SP500,Lennar Corporation
+LEVI,Consumo discrecional,fuera del S&P 1500,Levi Strauss & Co
+LH,Salud,SP500,Labcorp Holdings Inc.
+LHX,Industriales,SP500,"L3Harris Technologies, Inc."
+LII,Industriales,SP500,"Lennox International, Inc."
+LITE,Tecnología de la información,SP500,Lumentum Holdings Inc.
+LKQ,Consumo discrecional,SP600,LKQ Corporation
+LLY,Salud,SP500,Eli Lilly and Company
+LMT,Industriales,SP500,Lockheed Martin Corporation
+LNC,Finanzas,SP600,Lincoln National Corporation
+LNT,Utilities,SP500,Alliant Energy Corporation
+LOW,Consumo discrecional,SP500,"Lowe's Companies, Inc."
+LPLA,Finanzas,fuera del S&P 1500,LPL Financial Holdings Inc.
+LPX,Industriales,SP400,Louisiana-Pacific Corporation
+LRCX,Tecnología de la información,SP500,Lam Research Corporation
+LSCC,Tecnología de la información,SP400,Lattice Semiconductor Corporati
+LSTR,Industriales,SP400,"Landstar System, Inc."
+LUV,Industriales,SP500,Southwest Airlines Company
+LVS,Consumo discrecional,SP500,Las Vegas Sands Corp.
+LW,Consumo básico,SP600,"Lamb Weston Holdings, Inc."
+LYB,Materiales,SP500,LyondellBasell Industries NV
+LYFT,Industriales,SP600,"Lyft, Inc."
+LYV,Servicios de comunicación,SP500,"Live Nation Entertainment, Inc."
+M,Consumo discrecional,SP400,Macy's Inc
+MA,Finanzas,SP500,Mastercard Incorporated
+MAN,Industriales,SP600,ManpowerGroup
+MANH,Tecnología de la información,SP400,"Manhattan Associates, Inc."
+MAR,Consumo discrecional,SP500,Marriott International
+MAS,Industriales,SP500,Masco Corporation
+MAT,Consumo discrecional,SP400,"Mattel, Inc."
+MCD,Consumo discrecional,SP500,McDonald's Corporation
+MCHP,Tecnología de la información,SP500,Microchip Technology Incorporat
+MCK,Salud,SP500,McKesson Corporation
+MCO,Finanzas,SP500,Moody's Corporation
+MDB,Tecnología de la información,fuera del S&P 1500,"MongoDB, Inc."
+MDLZ,Consumo básico,SP500,"Mondelez International, Inc."
+MDT,Salud,SP500,Medtronic plc.
+MEDP,Salud,SP400,"Medpace Holdings, Inc."
+MET,Finanzas,SP500,"MetLife, Inc."
+META,Servicios de comunicación,SP500,"Meta Platforms, Inc."
+MGM,Consumo discrecional,SP500,MGM Resorts International
+MHK,Consumo discrecional,SP600,"Mohawk Industries, Inc."
+MIDD,Industriales,SP400,The Middleby Corporation
+MKL,Finanzas,fuera del S&P 1500,Markel Group Inc.
+MKSI,Tecnología de la información,SP400,MKS Inc.
+MKTX,Finanzas,SP600,"MarketAxess Holdings, Inc."
+MLM,Materiales,SP500,"Martin Marietta Materials, Inc."
+MMM,Industriales,SP500,3M Company
+MNST,Consumo básico,SP500,Monster Beverage Corporation
+MO,Consumo básico,SP500,"Altria Group, Inc."
+MOH,Salud,SP400,Molina Healthcare Inc
+MOS,Materiales,SP500,Mosaic Company (The)
+MPC,Energía,SP500,Marathon Petroleum Corporation
+MPWR,Tecnología de la información,SP500,"Monolithic Power Systems, Inc."
+MRK,Salud,SP500,"Merck & Company, Inc."
+MRNA,Salud,SP500,"Moderna, Inc."
+MRSH,Finanzas,SP500,Marsh
+MRVL,Tecnología de la información,SP500,"Marvell Technology, Inc."
+MS,Finanzas,SP500,Morgan Stanley
+MSCI,Finanzas,SP500,MSCI Inc.
+MSFT,Tecnología de la información,SP500,Microsoft Corporation
+MSI,Tecnología de la información,SP500,"Motorola Solutions, Inc."
+MSM,Industriales,SP400,"MSC Industrial Direct Company, "
+MSTR,Tecnología de la información,fuera del S&P 1500,Strategy Inc
+MTB,Finanzas,SP500,M&T Bank Corporation
+MTD,Salud,SP500,"Mettler-Toledo International, I"
+MTN,Consumo discrecional,SP400,"Vail Resorts, Inc."
+MTZ,Industriales,SP400,"MasTec, Inc."
+MU,Tecnología de la información,SP500,"Micron Technology, Inc."
+NBIX,Salud,SP400,"Neurocrine Biosciences, Inc."
+NCLH,Consumo discrecional,SP500,Norwegian Cruise Line Holdings 
+NDAQ,Finanzas,SP500,"Nasdaq, Inc."
+NDSN,Industriales,SP500,Nordson Corporation
+NEE,Utilities,SP500,"NextEra Energy, Inc."
+NEM,Materiales,SP500,Newmont Corporation
+NET,Tecnología de la información,fuera del S&P 1500,"Cloudflare, Inc."
+NFLX,Servicios de comunicación,SP500,"Netflix, Inc."
+NI,Utilities,SP500,NiSource Inc
+NKE,Consumo discrecional,SP500,"Nike, Inc."
+NOC,Industriales,SP500,Northrop Grumman Corporation
+NOV,Energía,SP400,NOV Inc.
+NOW,Tecnología de la información,SP500,"ServiceNow, Inc."
+NRG,Utilities,SP500,"NRG Energy, Inc."
+NSC,Industriales,SP500,Norfolk Southern Corporation
+NTAP,Tecnología de la información,SP500,"NetApp, Inc."
+NTNX,Tecnología de la información,SP400,"Nutanix, Inc."
+NTRS,Finanzas,SP500,Northern Trust Corporation
+NUE,Materiales,SP500,Nucor Corporation
+NVDA,Tecnología de la información,SP500,NVIDIA Corporation
+NVST,Salud,SP400,Envista Holdings Corporation
+NWSA,Servicios de comunicación,SP500,News Corporation
+NXST,Servicios de comunicación,SP400,"Nexstar Media Group, Inc."
+NYT,Servicios de comunicación,SP400,New York Times Company (The)
+OC,Industriales,SP400,Owens Corning Inc
+ODFL,Industriales,SP500,"Old Dominion Freight Line, Inc."
+OGE,Utilities,SP400,OGE Energy Corp
+OKTA,Tecnología de la información,SP500,"Okta, Inc."
+OLED,Tecnología de la información,SP400,Universal Display Corporation
+OLLI,Consumo básico,SP400,Ollie's Bargain Outlet Holdings
+OLN,Materiales,SP600,Olin Corporation
+OMC,Servicios de comunicación,SP500,Omnicom Group Inc.
+OMCL,Salud,SP600,"Omnicell, Inc."
+OMF,Finanzas,fuera del S&P 1500,"OneMain Holdings, Inc."
+ON,Tecnología de la información,SP500,ON Semiconductor Corporation
+ORCL,Tecnología de la información,SP500,Oracle Corporation
+ORI,Finanzas,SP400,Old Republic International Corp
+ORLY,Consumo discrecional,SP500,"O'Reilly Automotive, Inc."
+OSK,Industriales,SP400,Oshkosh Corporation (Holding Co
+OTIS,Industriales,SP500,Otis Worldwide Corporation
+OXY,Energía,SP500,Occidental Petroleum Corporatio
+OZK,Finanzas,SP400,Bank OZK
+PANW,Tecnología de la información,SP500,"Palo Alto Networks, Inc."
+PAYC,Tecnología de la información,SP400+SP600,"Paycom Software, Inc."
+PAYX,Industriales,SP500,"Paychex, Inc."
+PCAR,Industriales,SP500,PACCAR Inc.
+PCTY,Tecnología de la información,SP400,Paylocity Holding Corporation
+PEG,Utilities,SP500,Public Service Enterprise Group
+PEGA,Tecnología de la información,SP400,Pegasystems Inc.
+PEN,Salud,SP400,"Penumbra, Inc."
+PENN,Consumo discrecional,SP600,"PENN Entertainment, Inc."
+PEP,Consumo básico,SP500,"Pepsico, Inc."
+PFE,Salud,SP500,"Pfizer, Inc."
+PFG,Finanzas,SP500,Principal Financial Group Inc
+PFGC,Consumo básico,SP400,Performance Food Group Company
+PG,Consumo básico,SP500,Procter & Gamble Company (The)
+PGNY,Salud,SP600,"Progyny, Inc."
+PGR,Finanzas,SP500,Progressive Corporation (The)
+PH,Industriales,SP500,Parker-Hannifin Corporation
+PHM,Consumo discrecional,SP500,"PulteGroup, Inc."
+PII,Consumo discrecional,SP400,Polaris Inc.
+PINS,Servicios de comunicación,SP400,"Pinterest, Inc."
+PKG,Materiales,SP500,Packaging Corporation of Americ
+PLD,Inmobiliario,SP500,"Prologis, Inc."
+PLNT,Consumo discrecional,SP400,"Planet Fitness, Inc."
+PM,Consumo básico,SP500,Philip Morris International Inc
+PNC,Finanzas,SP500,"PNC Financial Services Group, I"
+PNFP,Finanzas,SP400,"Pinnacle Financial Partners, In"
+PNW,Utilities,SP500,Pinnacle West Capital Corporati
+PODD,Salud,SP500,Insulet Corporation
+POOL,Industriales,SP600,Pool Corporation
+POST,Consumo básico,SP400,"Post Holdings, Inc."
+PPG,Materiales,SP500,"PPG Industries, Inc."
+PPL,Utilities,SP500,PPL Corporation
+PRU,Finanzas,SP500,"Prudential Financial, Inc."
+PSA,Inmobiliario,SP500,Public Storage
+PTC,Tecnología de la información,SP500,PTC Inc.
+PVH,Consumo discrecional,SP400,PVH Corp.
+PWR,Industriales,SP500,"Quanta Services, Inc."
+PYPL,Finanzas,SP500,"PayPal Holdings, Inc."
+QCOM,Tecnología de la información,SP500,QUALCOMM Incorporated
+QTWO,Tecnología de la información,SP600,"Q2 Holdings, Inc."
+RARE,Salud,fuera del S&P 1500,Ultragenyx Pharmaceutical Inc.
+RCL,Consumo discrecional,SP500,Royal Caribbean Cruises Ltd.
+REGN,Salud,SP500,"Regeneron Pharmaceuticals, Inc."
+RF,Finanzas,SP500,Regions Financial Corporation
+RGA,Finanzas,SP400,"Reinsurance Group of America, I"
+RGEN,Salud,SP400,Repligen Corporation
+RGLD,Materiales,SP400,"Royal Gold, Inc."
+RH,Consumo discrecional,SP400,RH
+RHI,Industriales,SP600,Robert Half Inc.
+RJF,Finanzas,SP500,"Raymond James Financial, Inc."
+RL,Consumo discrecional,SP500,Ralph Lauren Corporation
+RMD,Salud,SP500,ResMed Inc.
+RNG,Tecnología de la información,SP600,"Ringcentral, Inc."
+ROK,Industriales,SP500,"Rockwell Automation, Inc."
+ROL,Industriales,SP500,"Rollins, Inc."
+ROP,Industriales,SP500,"Roper Technologies, Inc."
+ROST,Consumo discrecional,SP500,"Ross Stores, Inc."
+RPM,Materiales,SP400,RPM International Inc.
+RRR,Consumo discrecional,SP600,"Red Rock Resorts, Inc."
+RRX,Industriales,SP400,Regal Rexnord Corporation
+RS,Materiales,SP400,"Reliance, Inc."
+RSG,Industriales,SP500,"Republic Services, Inc."
+RTX,Industriales,SP500,RTX Corporation
+RVTY,Salud,SP500,"Revvity, Inc."
+SAIA,Industriales,SP400,"Saia, Inc."
+SAIC,Industriales,SP400,Science Applications Internatio
+SAM,Consumo básico,fuera del S&P 1500,"Boston Beer Company, Inc. (The)"
+SBUX,Consumo discrecional,SP500,Starbucks Corporation
+SCHW,Finanzas,SP500,Charles Schwab Corporation (The
+SCI,Consumo discrecional,SP400,Service Corporation Internation
+SF,Finanzas,SP400,Stifel Financial Corporation
+SGI,Consumo discrecional,SP400,Somnigroup International Inc.
+SHW,Materiales,SP500,Sherwin-Williams Company (The)
+SITE,Industriales,fuera del S&P 1500,"SiteOne Landscape Supply, Inc."
+SJM,Consumo básico,SP500,The J.M. Smucker Company
+SLAB,Tecnología de la información,SP400,"Silicon Laboratories, Inc."
+SLB,Energía,SP500,SLB Limited
+SLM,Finanzas,SP400,SLM Corporation
+SMG,Materiales,SP400,Scotts Miracle-Gro Company (The
+SNA,Industriales,SP500,Snap-On Incorporated
+SNPS,Tecnología de la información,SP500,"Synopsys, Inc."
+SNX,Tecnología de la información,SP400,TD SYNNEX Corporation
+SO,Utilities,SP500,Southern Company (The)
+SPG,Inmobiliario,SP500,"Simon Property Group, Inc."
+SPGI,Finanzas,SP500,S&P Global Inc.
+SRE,Utilities,SP500,DBA Sempra
+SRPT,Salud,SP600,"Sarepta Therapeutics, Inc."
+SSNC,Industriales,fuera del S&P 1500,"SS&C Technologies Holdings, Inc"
+ST,Tecnología de la información,SP400,Sensata Technologies Holding pl
+STE,Salud,SP500,STERIS plc (Ireland)
+STLD,Materiales,SP500,"Steel Dynamics, Inc."
+STT,Finanzas,SP500,State Street Corporation
+STZ,Consumo básico,SP500,"Constellation Brands, Inc."
+SWK,Industriales,SP500,"Stanley Black & Decker, Inc."
+SWKS,Tecnología de la información,SP500,"Skyworks Solutions, Inc."
+SYF,Finanzas,SP500,Synchrony Financial
+SYK,Salud,SP500,Stryker Corporation
+SYNA,Tecnología de la información,SP400,Synaptics Incorporated
+SYY,Consumo básico,SP500,Sysco Corporation
+T,Servicios de comunicación,SP500,AT&T Inc.
+TAP,Consumo básico,fuera del S&P 1500,Molson Coors Beverage Company
+TDG,Industriales,SP500,Transdigm Group Incorporated
+TDY,Industriales,SP500,Teledyne Technologies Incorpora
+TER,Tecnología de la información,SP500,"Teradyne, Inc."
+TFC,Finanzas,SP500,Truist Financial Corporation
+TFX,Salud,SP600,Teleflex Incorporated
+TGT,Consumo básico,SP500,Target Corporation
+THC,Salud,SP400,Tenet Healthcare Corporation
+THO,Consumo discrecional,SP400,"Thor Industries, Inc."
+TJX,Consumo discrecional,SP500,"TJX Companies, Inc. (The)"
+TKR,Industriales,SP400,Timken Company (The)
+TMO,Salud,SP500,Thermo Fisher Scientific Inc
+TMUS,Servicios de comunicación,SP500,"T-Mobile US, Inc."
+TNDM,Salud,SP600,"Tandem Diabetes Care, Inc."
+TNL,Consumo discrecional,SP400,Travel   Leisure Co.
+TOL,Consumo discrecional,SP400,"Toll Brothers, Inc."
+TPL,Energía,SP500,Texas Pacific Land Corporation
+TPR,Consumo discrecional,SP500,"Tapestry, Inc."
+TREX,Industriales,SP400,"Trex Company, Inc."
+TRGP,Energía,SP500,"Targa Resources, Inc."
+TRIP,Servicios de comunicación,SP600,"TripAdvisor, Inc."
+TRMB,Tecnología de la información,SP500,Trimble Inc.
+TROW,Finanzas,SP500,"T. Rowe Price Group, Inc."
+TRU,Industriales,SP400,TransUnion
+TRV,Finanzas,SP500,"The Travelers Companies, Inc."
+TSCO,Consumo discrecional,SP500,Tractor Supply Company
+TSLA,Consumo discrecional,SP500,"Tesla, Inc."
+TSN,Consumo básico,SP500,"Tyson Foods, Inc."
+TTC,Industriales,SP400,Toro Company (The)
+TTD,Servicios de comunicación,fuera del S&P 1500,"The Trade Desk, Inc."
+TTEK,Industriales,SP400,"Tetra Tech, Inc."
+TTWO,Servicios de comunicación,SP500,"Take-Two Interactive Software, "
+TWLO,Tecnología de la información,SP500,Twilio Inc.
+TXN,Tecnología de la información,SP500,Texas Instruments Incorporated
+TXRH,Consumo discrecional,SP400,"Texas Roadhouse, Inc."
+TXT,Industriales,SP500,Textron Inc.
+TYL,Tecnología de la información,SP500,"Tyler Technologies, Inc."
+UAL,Industriales,SP500,"United Airlines Holdings, Inc."
+UBER,Industriales,SP500,"Uber Technologies, Inc."
+UGI,Utilities,SP400,UGI Corporation
+UHS,Salud,SP500,"Universal Health Services, Inc."
+ULTA,Consumo discrecional,SP500,"Ulta Beauty, Inc."
+UNH,Salud,SP500,UnitedHealth Group Incorporated
+UNM,Finanzas,SP400,Unum Group
+UNP,Industriales,SP500,Union Pacific Corporation
+UPS,Industriales,SP500,"United Parcel Service, Inc."
+URI,Industriales,SP500,"United Rentals, Inc."
+USB,Finanzas,SP500,U.S. Bancorp
+USFD,Consumo básico,SP400,US Foods Holding Corp.
+UTHR,Salud,SP400,United Therapeutics Corporation
+V,Finanzas,SP500,Visa Inc.
+VAC,Consumo discrecional,SP600,Marriott Vacations Worldwide Co
+VEEV,Salud,SP500,Veeva Systems Inc.
+VFC,Consumo discrecional,SP400,V.F. Corporation
+VIRT,Finanzas,SP600,"Virtu Financial, Inc."
+VLO,Energía,SP500,Valero Energy Corporation
+VMC,Materiales,SP500,Vulcan Materials Company (Holdi
+VOYA,Finanzas,SP400,"Voya Financial, Inc."
+VRNS,Tecnología de la información,fuera del S&P 1500,"Varonis Systems, Inc."
+VRSK,Industriales,SP500,"Verisk Analytics, Inc."
+VRSN,Tecnología de la información,SP500,"VeriSign, Inc."
+VRTX,Salud,SP500,Vertex Pharmaceuticals Incorpor
+VST,Utilities,SP500,Vistra Corp.
+VVV,Materiales,SP400,Valvoline Inc.
+VZ,Servicios de comunicación,SP500,Verizon Communications Inc.
+W,Consumo discrecional,fuera del S&P 1500,Wayfair Inc.
+WAB,Industriales,SP500,Westinghouse Air Brake Technolo
+WAL,Finanzas,SP400,Western Alliance Bancorporation
+WAT,Salud,SP500,Waters Corporation
+WCC,Industriales,SP400,"WESCO International, Inc."
+WDAY,Tecnología de la información,SP500,"Workday, Inc."
+WDC,Tecnología de la información,SP500,Western Digital Corporation
+WEC,Utilities,SP500,"WEC Energy Group, Inc."
+WEX,Finanzas,SP400,WEX Inc.
+WFC,Finanzas,SP500,Wells Fargo & Company
+WH,Consumo discrecional,SP400,"Wyndham Hotels & Resorts, Inc."
+WHR,Consumo discrecional,SP400,Whirlpool Corporation
+WK,Tecnología de la información,SP600,Workiva Inc.
+WM,Industriales,SP500,"Waste Management, Inc."
+WMB,Energía,SP500,"Williams Companies, Inc. (The)"
+WMS,Industriales,SP400,"Advanced Drainage Systems, Inc."
+WMT,Consumo básico,SP500,Walmart Inc.
+WRB,Finanzas,SP500,W.R. Berkley Corporation
+WSM,Consumo discrecional,SP500,"Williams-Sonoma, Inc."
+WSO,Industriales,SP400,"Watsco, Inc."
+WST,Salud,SP500,"West Pharmaceutical Services, I"
+WTRG,Utilities,SP400,"Essential Utilities, Inc."
+WU,Finanzas,SP600,Western Union Company (The)
+WWD,Industriales,SP400,"Woodward, Inc."
+WYNN,Consumo discrecional,SP500,"Wynn Resorts, Limited"
+XEL,Utilities,SP500,Xcel Energy Inc.
+XOM,Energía,SP500,ExxonMobil Holdings Corporation
+XPO,Industriales,SP400,"XPO, Inc."
+XRAY,Salud,SP400,DENTSPLY SIRONA Inc.
+XYL,Industriales,SP500,Xylem Inc.
+XYZ,Finanzas,SP500,"Block, Inc."
+YETI,Consumo discrecional,SP400,"YETI Holdings, Inc."
+YUM,Consumo discrecional,SP500,"Yum! Brands, Inc."
+ZBH,Salud,SP500,"Zimmer Biomet Holdings, Inc."
+ZBRA,Tecnología de la información,SP500,Zebra Technologies Corporation
+ZD,Servicios de comunicación,SP600,"Ziff Davis, Inc."
+ZG,Servicios de comunicación,fuera del S&P 1500,"Zillow Group, Inc."
+ZION,Finanzas,SP400,Zions Bancorporation N.A.
+ZM,Tecnología de la información,fuera del S&P 1500,"Zoom Communications, Inc."
+ZS,Tecnología de la información,fuera del S&P 1500,"Zscaler, Inc."
+ZTS,Salud,SP500,Zoetis Inc.
+ZWS,Industriales,SP600,Zurn Elkay Water Solutions Corp

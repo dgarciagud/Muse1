@@ -1,0 +1,12 @@
+# Datos pesados / regenerables: fuera del repo
+*.parquet
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.mp3
+.env
+.env.*
+!/.env.example
+study_2026-12-14/data/*.parquet
+data/*.parquet

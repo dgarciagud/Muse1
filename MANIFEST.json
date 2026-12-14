@@ -1,0 +1,254 @@
+{
+  "repo": "dgarciagud/Muse1",
+  "prepared": "2026-12-14",
+  "files": 49,
+  "total_bytes": 1044978,
+  "excluded": "parquet (~2.8GB), .venv, logs, mp3",
+  "items": [
+    {
+      "path": ".gitignore",
+      "bytes": 169,
+      "sha256": "f57a66aad53b77c4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2245,
+      "sha256": "9c0c223d4c73146d"
+    },
+    {
+      "path": "build_price_panel.py",
+      "bytes": 3945,
+      "sha256": "0599ddca5d743809"
+    },
+    {
+      "path": "data/darwinex_zero_gics_nivel2_2026-12-14.csv",
+      "bytes": 49692,
+      "sha256": "e27bccc80545b06b"
+    },
+    {
+      "path": "data/darwinex_zero_por_sector_2026-12-14.csv",
+      "bytes": 33523,
+      "sha256": "2877e0d97bf3fbc1"
+    },
+    {
+      "path": "data/darwinex_zero_stocks_2026-12-14.txt",
+      "bytes": 2819,
+      "sha256": "ca29dfaacb7818bd"
+    },
+    {
+      "path": "data/dz_by_sector.json",
+      "bytes": 6462,
+      "sha256": "0605e6f903be0704"
+    },
+    {
+      "path": "data/dz_sectors_yahoo.json",
+      "bytes": 92777,
+      "sha256": "92866e3f1fe82356"
+    },
+    {
+      "path": "data/gics_corrections.json",
+      "bytes": 974,
+      "sha256": "d70c2e21a8e8dc52"
+    },
+    {
+      "path": "data/sp400_2026-12-14.txt",
+      "bytes": 1736,
+      "sha256": "4031bfb5dcab1f72"
+    },
+    {
+      "path": "data/sp500_2026-12-14.txt",
+      "bytes": 2110,
+      "sha256": "9db05fa67e1a814d"
+    },
+    {
+      "path": "data/sp600_2026-12-14.txt",
+      "bytes": 2728,
+      "sha256": "659ad0f93b3059bd"
+    },
+    {
+      "path": "docs/clasicos-vs-ml-diseno-experimento.md",
+      "bytes": 6556,
+      "sha256": "72e9333ba3a55d09"
+    },
+    {
+      "path": "docs/especificacion-6-factores-datos-gratuitos.md",
+      "bytes": 6737,
+      "sha256": "0660a64d187bc162"
+    },
+    {
+      "path": "docs/ml4t-entorno.md",
+      "bytes": 2252,
+      "sha256": "92134e354092a076"
+    },
+    {
+      "path": "docs/protocolo-vida-media-factor.md",
+      "bytes": 3224,
+      "sha256": "6d662a31ae632e78"
+    },
+    {
+      "path": "docs/value-precio-actual-vs-momentum.md",
+      "bytes": 3131,
+      "sha256": "11ff2352197fc805"
+    },
+    {
+      "path": "reports/cartera_factorial_objetivo_2026-12-14.csv",
+      "bytes": 223924,
+      "sha256": "063f62744bd62d04"
+    },
+    {
+      "path": "reports/darwinex_zero_gics_nivel2_2026-12-14.csv",
+      "bytes": 49692,
+      "sha256": "e27bccc80545b06b"
+    },
+    {
+      "path": "reports/darwinex_zero_por_sector_2026-12-14.csv",
+      "bytes": 33523,
+      "sha256": "2877e0d97bf3fbc1"
+    },
+    {
+      "path": "reports/factorial_equity_drawdown_2026-12-14.png",
+      "bytes": 203376,
+      "sha256": "9d4ec9f5ad43c508"
+    },
+    {
+      "path": "reports/factorial_ic_decay_2026-12-14.png",
+      "bytes": 131029,
+      "sha256": "959c7fe8a384237b"
+    },
+    {
+      "path": "reports/factorial_ic_factores_2026-12-14.png",
+      "bytes": 42862,
+      "sha256": "7fa7f43a7633c557"
+    },
+    {
+      "path": "reports/informe_cartera_factorial_2026-12-14.md",
+      "bytes": 12431,
+      "sha256": "44c91a0a0c397952"
+    },
+    {
+      "path": "scripts/gics_level2.py",
+      "bytes": 11672,
+      "sha256": "a7415c50ccd5e42b"
+    },
+    {
+      "path": "study_2026-12-14/data/fundamentals_coverage_current.csv",
+      "bytes": 743,
+      "sha256": "72570b1e6fd1516e"
+    },
+    {
+      "path": "study_2026-12-14/data/prices_coverage_by_year.csv",
+      "bytes": 225,
+      "sha256": "135b76d711c5ca82"
+    },
+    {
+      "path": "study_2026-12-14/data/prices_meta.json",
+      "bytes": 145,
+      "sha256": "82525653c05284ae"
+    },
+    {
+      "path": "study_2026-12-14/data/ticker_cik.json",
+      "bytes": 11675,
+      "sha256": "59a7ed904850eb6e"
+    },
+    {
+      "path": "study_2026-12-14/output/backtest_summary.csv",
+      "bytes": 2093,
+      "sha256": "8a30abebff433961"
+    },
+    {
+      "path": "study_2026-12-14/output/characteristic_ic.csv",
+      "bytes": 1887,
+      "sha256": "d7731ae75ee24a99"
+    },
+    {
+      "path": "study_2026-12-14/output/factor_correlations.csv",
+      "bytes": 739,
+      "sha256": "dc2a92759c815cd4"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_composite.csv",
+      "bytes": 4136,
+      "sha256": "0a0874408c1f08f9"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_decay.csv",
+      "bytes": 3087,
+      "sha256": "03411f04347a14ba"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_fund_momentum.csv",
+      "bytes": 4141,
+      "sha256": "efd24845e4808273"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_investment.csv",
+      "bytes": 4152,
+      "sha256": "04a6eda2e6d7849d"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_low_risk.csv",
+      "bytes": 4113,
+      "sha256": "8ee0795fd4364dbc"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_momentum.csv",
+      "bytes": 4120,
+      "sha256": "1e9003efb13f1f13"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_quality.csv",
+      "bytes": 4144,
+      "sha256": "b3a70510b7354d1e"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_table.csv",
+      "bytes": 700,
+      "sha256": "17234b0c5f733470"
+    },
+    {
+      "path": "study_2026-12-14/output/ic_value.csv",
+      "bytes": 4141,
+      "sha256": "1add8e073fe74c82"
+    },
+    {
+      "path": "study_2026-12-14/output/proposal_checks.json",
+      "bytes": 922,
+      "sha256": "93f65e25b92968cb"
+    },
+    {
+      "path": "study_2026-12-14/scripts/analysis.py",
+      "bytes": 22276,
+      "sha256": "9819bb684944bc50"
+    },
+    {
+      "path": "study_2026-12-14/scripts/build_fundamentals.py",
+      "bytes": 11752,
+      "sha256": "0c24815fd6196eac"
+    },
+    {
+      "path": "study_2026-12-14/scripts/download_edgar.py",
+      "bytes": 2220,
+      "sha256": "27587e0b1c960fef"
+    },
+    {
+      "path": "study_2026-12-14/scripts/download_prices.py",
+      "bytes": 3603,
+      "sha256": "a56f631a0178f699"
+    },
+    {
+      "path": "study_2026-12-14/scripts/download_raw_close.py",
+      "bytes": 1555,
+      "sha256": "0f1edaa1d5a8716d"
+    },
+    {
+      "path": "study_2026-12-14/scripts/make_report.py",
+      "bytes": 13552,
+      "sha256": "9bb23a096e1909a9"
+    },
+    {
+      "path": "study_2026-12-14/trials.jsonl",
+      "bytes": 9268,
+      "sha256": "4832aa510ca46bc7"
+    }
+  ]
+}
